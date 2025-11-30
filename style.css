@@ -222,17 +222,19 @@ nav .right a span {
 .testimony-section .group .person-detail p:last-child {
     font-weight: normal;
 }
+
 /* contact section  */
 
-.contact-section{
+.contact-section {
     padding: 0 50px;
     margin-bottom: 100px;
 }
 
-.contact-section  h2 {
+.contact-section h2 {
     font-size: 35px;
     margin-bottom: 30px;
 }
+
 .contact-section .group {
     display: flex;
     gap: 50px;
@@ -242,14 +244,16 @@ nav .right a span {
     flex: 3;
     margin-top: 20px;
 }
+
 .contact-section .group form {
     flex: 3;
     display: flex;
     flex-direction: column;
 }
+
 .contact-section .group form input,
 .contact-section .group form textarea {
-    
+
     font-family: 'Poppins', sans-serif;
     border: 2px solid var(--link-color);
     background-color: transparent;
@@ -258,6 +262,7 @@ nav .right a span {
     outline: none;
     resize: none;
 }
+
 .contact-section .group form button {
     font-size: 18px;
     color: #fff;
@@ -268,6 +273,7 @@ nav .right a span {
     cursor: pointer;
     transition: .15s;
 }
+
 .contact-section .group form button:hover {
     filter: brightness(.9);
 
@@ -275,75 +281,78 @@ nav .right a span {
 
 /* Responsive */
 @media (max-width: 740px) {
-  /* SECTION 1: Hero */
-  .hero-section {
-    flex-direction: column-reverse;
-  }
 
-  .hero-section .headshot img {
-    width: 300px;
-  }
+    /* SECTION 1: Hero */
+    .hero-section {
+        flex-direction: column-reverse;
+    }
 
-  /* SECTION 3: Testimony */
-  .testimony-section {
-    text-align: center;
-  }
+    .hero-section .headshot img {
+        width: 300px;
+    }
 
-  .testimony-section .group {
-    flex-direction: column;
-  }
+    /* SECTION 3: Testimony */
+    .testimony-section {
+        text-align: center;
+    }
 
-  /* SECTION 4: Contact */
-  .contact-section .group {
-    flex-direction: column;
-  }
+    .testimony-section .group {
+        flex-direction: column;
+    }
+
+    /* SECTION 4: Contact */
+    .contact-section .group {
+        flex-direction: column;
+    }
 }
 
 @media (max-width: 600px) {
-  /* NAVBAR */
-  nav {
-    padding: 0 20px;
-  }
 
-  nav .right a {
-    font-size: 22px;
-  }
+    /* NAVBAR */
+    nav {
+        padding: 0 20px;
+    }
 
-  nav .right a:last-child {
-    color: var(--text-color);
-    background-color: transparent;
-    padding: 0;
-  }
+    nav .right a {
+        font-size: 22px;
+    }
 
-  nav .right a span {
-    display: none;
-  }
+    nav .right a:last-child {
+        color: var(--text-color);
+        background-color: transparent;
+        padding: 0;
+    }
 
-  /* SECTION 1: Hero */
-  .hero-section {
-    padding: 0 20px;
-  }
+    nav .right a span {
+        display: none;
+    }
 
-  .hero-section .text h2 {
-    font-size: 30px;
-  }
+    /* SECTION 1: Hero */
+    .hero-section {
+        padding: 0 20px;
+    }
 
-  /* SECTION 2: Skills */
-  .skills-section {
-    padding: 0 20px;
-  }
+    .hero-section .hero-content h1 {
+        font-size: 30px;
+    }
 
-  .skills-section .cells .cell span {
-    font-size: 16px;
-  }
+    /* SECTION 2: Skills */
+    .skills-section {
+        padding: 0 20px;
+    }
 
-  /* SECTION 3: Testimony */
-  .testimony-section {
-    padding: 0 20px;
-  }
+    .skills-section .cells .cell span {
+        font-size: 16px;
+    }
+
+    /* SECTION 3: Testimony */
+    .testimony-section {
+        padding: 0 20px;
+    }
+
     /* SECTION 4: Contact */
-  .contact-section {
-    padding: 0 20px;
-  }
-  
+    .contact-section {
+        padding: 0 20px;
+    }
+
 }
